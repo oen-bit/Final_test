@@ -1,0 +1,2 @@
+{"event": "start", "mode": "real_api", "run_id": "20261216T152423_f0236a", "case": "angry", "model": "gemini-3.8-flash", "db": "system_db.json", "message": "D-101 보일러에서 온수가 나오지 않습니다. 현재 처리 상태와 제가 할 수 있는 조치를 알려 주세요. 며칠째 아무 연락도 없어서 정말 화가 나요."}
+{"event": "mcp_connected", "read_tools": ["get_contract", "list_defects", "get_defect"], "graph_only_tools": ["create_repair_request", "record_handoff"], "db": "C:\\Users\\rlaqh\\인지감성\\salimit-agent\\data\\system_db.json"}

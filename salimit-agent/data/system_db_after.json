@@ -1,0 +1,65 @@
+{
+  "_note": "시연용 변경본: D-101에 수리기사 방문 일정이 잡힌 상태, D-103은 3회째 재접수된 상태.",
+  "today": "2026-12-10",
+  "session_tenant": "tenant_007",
+  "contracts": {
+    "C-301": {
+      "tenant_id": "tenant_007",
+      "unit": "살림빌라 301호(가상)",
+      "landlord": "L-12(가상 임대인)",
+      "manager": "M-03(가상 담당 매니저)",
+      "lease_start": "2026-03-01",
+      "lease_end": "2028-02-29"
+    },
+    "C-405": {
+      "tenant_id": "tenant_099",
+      "unit": "살림빌라 405호(가상)",
+      "landlord": "L-12(가상 임대인)",
+      "manager": "M-03(가상 담당 매니저)",
+      "lease_start": "2025-09-01",
+      "lease_end": "2027-08-31"
+    }
+  },
+  "defects": {
+    "D-101": {
+      "contract_id": "C-301",
+      "category": "난방·온수",
+      "summary": "보일러 온수가 나오지 않음",
+      "urgent": true,
+      "reported_at": "2026-12-08",
+      "status": "기사 배정",
+      "visit_date": "2026-12-11",
+      "reports_count": 1
+    },
+    "D-102": {
+      "contract_id": "C-301",
+      "category": "곰팡이·결로",
+      "summary": "욕실 천장 곰팡이",
+      "urgent": false,
+      "reported_at": "2026-11-20",
+      "status": "수리 완료",
+      "visit_date": "2026-11-24",
+      "reports_count": 1
+    },
+    "D-103": {
+      "contract_id": "C-301",
+      "category": "누수·배관",
+      "summary": "싱크대 하부 배관 누수",
+      "urgent": false,
+      "reported_at": "2026-12-01",
+      "status": "기사 배정",
+      "visit_date": "2026-12-12",
+      "reports_count": 3
+    },
+    "D-201": {
+      "contract_id": "C-405",
+      "category": "전기",
+      "summary": "거실 콘센트 고장",
+      "urgent": false,
+      "reported_at": "2026-12-05",
+      "status": "접수됨",
+      "visit_date": null,
+      "reports_count": 1
+    }
+  }
+}
